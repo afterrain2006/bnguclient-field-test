@@ -98,3 +98,9 @@ npm run dev -- --mqtt-port 1884 --udp-port 3335
 2026-09-18 本地检查：TypeScript 类型检查、19 项协议测试、前端构建、浏览器界面检查均通过；独立打包目录内的 Windows release 程序使用本机 Mock 收到 MQTT 状态并解码 UDP H.265（检查时 95 帧），菜单与输入释放检查无页面错误。记录见 `artifacts/browser-check.json` 和 `artifacts/release-check.json`。这些是软件检查，现场裁判与电控仍需按测试指南实测。
 
 源码协议定义在 [`UDP-MQTT Server/proto/messages.proto`](UDP-MQTT%20Server/proto/messages.proto)，自定义字节布局说明见 [设备接口](docs/reference/DEVICE_INTERFACES.md)。先前对照版的测试记录保存在 `docs/reference/VALIDATION.md`，其中的结果不自动等同于本台架测试版的实机结果。
+
+## 许可证
+
+客户端基于 [JNU-SHARK/SharkClient](https://github.com/JNU-SHARK/SharkClient) 开发。客户端整体及其基于上游的修改继续适用 [GNU GPL 第 3 版](LICENSE)，保留上游版权和贡献者声明。
+
+由 afterrain2006（jasonwjc2006）独立创作、可与客户端分开使用的代码和文档采用 [MIT + NO CLAUDE（MITNC-1.0）](LICENSE-MITNC)，包括 [RM2026 模拟服务器](tools/rm2026-mock-server/)和独立撰写的测试说明。该授权仅适用于这些作品单独使用时的原创部分，不给 GPL 许可的客户端附加限制。上游代码、派生补丁、第三方组件、协议文件和非原创素材保留原有许可。
